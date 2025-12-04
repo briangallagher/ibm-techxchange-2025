@@ -713,4 +713,4 @@ root:
   - applyToTask: true
     field: KUBERNETES_VOLUMES
 schemaVersion: 2.1.0
-sdkVersion: kfp-2.14.2
+sdkVersion: kfp-2.15.2
